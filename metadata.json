@@ -1,0 +1,19 @@
+{
+    "slug_name": "accenture-presentation-web",
+    "display_name": "Accenture Presentation Web",
+    "artefact_type": "skill",
+    "version": "1.0.0",
+    "tier": 3,
+    "status": "active",
+    "owner": {
+      "name": "Gosha Khromov",
+      "email": "georgy.khromov@accenture.com",
+      "market": "CEE"
+    },
+
+    "typical_cost_per_invocation_usd": 0.05,
+    "created": "2026-05-27",
+    "last_reviewed": "2026-07-07",
+    "review_cycle_days": 90
+  }
+  
